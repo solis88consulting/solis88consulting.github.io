@@ -1,10 +1,12 @@
-# Thomas Anthony White — AI Systems Architect & Workflow Consultant
+# Solis 88 Consulting Portfolio
 
-Live Portfolio: **https://solis88consulting.github.io/**
+Portfolio and project hub for **Thomas Anthony White / Solis 88 Consulting**, hosted on GitHub Pages.
 
-## Overview
-Portfolio and consulting hub for **Solis 88 Consulting**, showcasing deterministic workflow automation pipelines, interactive web systems, and real-time Voice AI orchestration.
+## Live Pages & Sub-Sites
+* **Main Portfolio:** [https://solis88consulting.github.io/](https://solis88consulting.github.io/)
+* **CoreHub (Order Funnel & n8n Pipeline):** [https://solis88consulting.github.io/corehub/?source=portfolio_readme](https://solis88consulting.github.io/corehub/?source=portfolio_readme)
+* **Tunescape:** [https://solis88consulting.github.io/tunescape/](https://solis88consulting.github.io/tunescape/)
 
-## Featured Projects
-- **[Tunescape](https://solis88consulting.github.io/tunescape/)** — Interactive Web Audio API synthesizer and 8-step pentatonic sequencer.
-- **[CoreHub](https://solis88consulting.github.io/corehub/)** -- CoreHub — End-to-end operational intake funnel, dynamic source attribution, and automated order orchestration pipeline 
+## Repository Structure
+* **Public hosting repositories:** Serve static front-end pages and sanitized architecture showcases via GitHub Pages (`main` branch, `/ (root)`).
+* **Private repositories:** Store sensitive automation credentials, internal sheet/webhook identifiers, and raw workflow JSON exports.
